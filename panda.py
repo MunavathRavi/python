@@ -1,28 +1,28 @@
 import pandas as pd
-# import the pandas and
-# pandas it repsend the data panel data anaylsis
-# pd.DataFrame  = 2d dimenstional
-# pd.Series = 1D dimensation
-# pd.read_csv =  read data from any databases
-# head and tail
-# pd.head  =  top   5 rows
-# pd.tail = "last" 5 rows
+import the pandas and
+pandas it repsend the data panel data anaylsis
+pd.DataFrame  = 2d dimenstional
+pd.Series = 1D dimensation
+d.read_csv =  read data from any databases
+head and tail
+pd.head  =  top   5 rows
+pd.tail = "last" 5 rows
 #d.info()
 #d.disc
 #d.loc(roe_number,colum)
-# pd.r
-# d = {
-#     "name":["ravi","neham","soumith"],
-#     "age": [23,34,56]
-# }
-# df= pd.DataFrame(d)
-# print(df)
+#pd.r
+d = {
+    "name":["ravi","neham","soumith"],
+   "age": [23,34,56]
+}
+df= pd.DataFrame(d)
+print(df)
 
-#d = ["ravi","darling",'neham'],index= [23,34,1]
-# df = pd.Series(["ravi","darling",'neham'],index= [23,34,1])
-# print(df)
-# perdiction
-#pdbc: python data bases coneter
+d = ["ravi","darling",'neham'],index= [23,34,1]
+df = pd.Series(["ravi","darling",'neham'],index= [23,34,1])
+print(df)
+perdiction
+pdbc: python data bases coneter
 #databases  : it store the data in databases
 #pdbs it 3 rd party pip install mysql-connector-python
 #it used to connect 
@@ -59,8 +59,8 @@ print(df[df["category"].isin(["jewelery","eletronics"])])
 # print(df)
 # print(df.head(10))
 # print(df.loc[4:15])
-# print(df.iloc[2,4])
-# f = df.query("category == eletronics")
-# j= df[df["category"]== "jewelery"]
-# j.loc[2:]
-# print(j)
+rint(df.iloc[2,4])
+f = df.query("category == eletronics")
+j= df[df["category"]== "jewelery"]
+j.loc[2:]
+print(j)
